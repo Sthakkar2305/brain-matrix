@@ -2,7 +2,7 @@
   "name": "Brain Matrix – AI Math Puzzle",
   "short_name": "Brain Matrix",
   "description": "Premium AI-powered neural math puzzle game. Train your brain with dynamic patterns!",
-  "start_url": "./index.html",
+  "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#03030f",
